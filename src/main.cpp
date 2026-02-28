@@ -1,14 +1,18 @@
 #include <Arduino.h>
+
 /**
- * @file main.ino
- * @brief Embedded Light Intensity Monitoring using LDR
- * @author YOUR_NAME
- * @date YYYY-MM-DD
+ * @file main.cpp
+ * @brief Embedded Light Detection System using LDR
+ * @author Kashish Gupta
+ * @date 2026-02-28
  *
  * @details
- * Reads analog brightness data from LDR sensor
- * and displays structured output via Serial Monitor.
+ * This program reads the analog value from an LDR (Light Dependent Resistor)
+ * connected in a voltage divider configuration.
+ * The system prints light intensity values to the Serial Monitor
+ * and determines whether the environment is bright or dark.
  */
+
 
  // TODO 1:
  // Define LDR analog pin (Use A0)
