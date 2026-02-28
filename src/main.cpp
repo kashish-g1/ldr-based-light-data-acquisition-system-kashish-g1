@@ -34,6 +34,7 @@ void setup() {
     // TODO 4:
     // Print system initialization message
     Serial.println("LDR Light Detection System Initialized");
+
 }
 
 void loop() {
